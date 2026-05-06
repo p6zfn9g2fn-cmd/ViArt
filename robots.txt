@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Sitemap (обновите домен после публикации)
+Sitemap: https://example.com/sitemap.xml
+

@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Гостевой дом «ViArt» — проживание и отдых</title>
+    <meta
+      name="description"
+      content="Уютные номера, завтраки, быстрый Wi‑Fi. Удобное бронирование: даты, гости, контакты — и мы подтвердим в течение дня."
+    />
+    <meta name="theme-color" content="#0b1220" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Гостевой дом «ViArt»" />
+    <meta
+      property="og:description"
+      content="Уютные номера, завтраки, быстрый Wi‑Fi. Быстрое бронирование онлайн."
+    />
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%230b1220' d='M0 0h64v64H0z'/%3E%3Cpath fill='%23ffffff' d='M32 10c-9 7-14 15-14 24 0 10 7 18 14 20 7-2 14-10 14-20 0-9-5-17-14-24z'/%3E%3Cpath fill='%230ea5e9' d='M24 34h16v4H24z'/%3E%3C/svg%3E" />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Перейти к содержанию</a>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="На главную">
+          <span class="brand-mark" aria-hidden="true">V_A</span>
+          <span class="brand-text">
+            <span class="brand-title">ViArt</span>
+            <span class="brand-subtitle">гостевой дом</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Основная навигация">
+          <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-links">
+            <span class="nav-toggle-lines" aria-hidden="true"></span>
+            <span class="sr-only">Меню</span>
+          </button>
+          <div class="nav-links" id="nav-links" data-nav-links>
+            <a href="#rooms">Номера</a>
+            <a href="#amenities">Удобства</a>
+            <a href="#gallery">Галерея</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contacts">Контакты</a>
+          </div>
+        </nav>
+
+        <div class="header-cta">
+          <a class="btn btn-ghost" href="tel:+79189099300" data-phone>+7 (918) 909‑93‑00</a>
+          <a class="btn btn-primary" href="#booking">Забронировать</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="content">
+      <section class="hero" id="top">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="pill">
+              <span class="dot" aria-hidden="true"></span>
+              Подтверждение брони в течение дня
+            </p>
+            <h1>Отдых в тишине, сервис — как в отеле</h1>
+            <p class="lead">
+              Уютные номера, свежие завтраки, быстрый Wi‑Fi и внимание к деталям. Подходит для семей, пар и командировок, а также возможное предоставление тур услуг.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#booking">Проверить даты</a>
+              <a class="btn btn-ghost" href="#rooms">Посмотреть номера</a>
+            </div>
+            <div class="hero-trust">
+              <div class="trust-item">
+                <span class="trust-number">7–10 мин</span>
+                <span class="trust-label">до моря</span>
+              </div>
+              <div class="trust-item">
+                <span class="trust-number">15 мин</span>
+                <span class="trust-label">до Лазаревского</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-card">
+            <div class="hero-card-bg" aria-hidden="true"></div>
+            <div class="hero-card-content">
+              <h2 class="h3">Быстрое бронирование</h2>
+              <p class="muted">Оставьте заявку — мы уточним детали и подтвердим.</p>
+              <form class="booking" id="booking" data-booking-form>
+                <div class="grid-2">
+                  <label class="field">
+                    <span class="label">Заезд</span>
+                    <input name="checkin" type="date" required />
+                  </label>
+                  <label class="field">
+                    <span class="label">Выезд</span>
+                    <input name="checkout" type="date" required />
+                  </label>
+                </div>
+
+                <div class="grid-2">
+                  <label class="field">
+                    <span class="label">Гости</span>
+                    <select name="guests" required>
+                      <option value="" selected disabled>Выберите</option>
+                      <option>1</option>
+                      <option>2</option>
+                      <option>3</option>
+                      <option>4</option>
+                    </select>
+                  </label>
+                  <label class="field">
+                    <span class="label">Номер</span>
+                    <select name="room">
+                      <option value="Любой" selected>Любой</option>
+                      <option value="Стандарт">Стандарт</option>
+                      <option value="Комфорт">Комфорт</option>
+                    </select>
+                  </label>
+                </div>
+
+                <label class="field">
+                  <span class="label">Телефон или WhatsApp</span>
+                  <input name="phone" inputmode="tel" autocomplete="tel" placeholder="+7 ___ ___‑__‑__" required />
+                </label>
+
+                <label class="field">
+                  <span class="label">Комментарий (необязательно)</span>
+                  <textarea name="comment" rows="3" placeholder="Например: поздний заезд, детская кроватка, питомец"></textarea>
+                </label>
+
+                <button class="btn btn-primary btn-block" type="submit">Отправить заявку</button>
+                <p class="muted tiny">
+                  Нажимая «Отправить», вы соглашаетесь с обработкой персональных данных.
+                </p>
+              </form>
+
+              <div class="form-toast" role="status" aria-live="polite" data-toast hidden></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="rooms">
+        <div class="container">
+          <div class="section-head">
+            <h2>Номера</h2>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <div class="card-media" style="display:flex;gap:2px;">
+                <img src="photo_09.jpeg" alt="Номер Стандарт" style="width:50%;height:220px;object-fit:cover;display:block;">
+                <img src="photo_02.jpeg" alt="Санузел Стандарт" style="width:50%;height:220px;object-fit:cover;display:block;">
+              </div>
+              <div class="card-body">
+                <h3>Стандарт</h3>
+                <ul class="bullets">
+                  <li>1–2 гостя</li>
+                  <li>Душ, санузел совместный</li>
+                  <li>Wi‑Fi</li>
+                </ul>
+                <div class="card-foot">
+                  <div>
+                    <div class="price">от 2000 ₽</div>
+                    <div class="muted tiny">за ночь</div>
+                  </div>
+                  <a class="btn btn-ghost" href="#booking">Забронировать</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media" style="display:flex;gap:2px;">
+                <img src="photo_08.jpeg" alt="Номер Комфорт" style="width:50%;height:220px;object-fit:cover;display:block;">
+                <img src="photo_11.jpeg" alt="Санузел Комфорт" style="width:50%;height:220px;object-fit:cover;display:block;">
+              </div>
+              <div class="card-body">
+                <h3>Комфорт</h3>
+                <ul class="bullets">
+                  <li>1–4 гостя</li>
+                  <li>Больше пространства</li>
+                  <li>Чай/кофе, кондиционер, ТВ</li>
+                </ul>
+                <div class="card-foot">
+                  <div>
+                    <div class="price">от 3000 ₽</div>
+                    <div class="muted tiny">за ночь</div>
+                  </div>
+                  <a class="btn btn-ghost" href="#booking">Забронировать</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-soft" id="amenities">
+        <div class="container">
+          <div class="section-head">
+            <h2>Удобства и сервис</h2>
+            <p class="muted">То, что чаще всего спрашивают перед бронированием.</p>
+          </div>
+
+          <div class="amenities">
+            <div class="amenity">
+              <div class="icon" aria-hidden="true">☕</div>
+              <div>
+                <h3 class="h4">Завтраки</h3>
+                <p class="muted">Домашнее меню, утренния дневная и вечерняя еда.</p>
+              </div>
+            </div>
+            <div class="amenity">
+              <div class="icon" aria-hidden="true">📶</div>
+              <div>
+                <h3 class="h4">Быстрый Wi‑Fi</h3>
+                <p class="muted">Подойдёт для работы, видеозвонков и онлайн‑учёбы.</p>
+              </div>
+            </div>
+            <div class="amenity">
+              <div class="icon" aria-hidden="true">🧺</div>
+              <div>
+                <h3 class="h4">Уборка</h3>
+                <p class="muted">Ежедневно или по запросу — прозрачные правила для гостей.</p>
+              </div>
+            </div>
+            <div class="amenity">
+              <div class="icon" aria-hidden="true">🐾</div>
+              <div>
+                <h3 class="h4">Можно с питомцами*</h3>
+                <p class="muted">На все нюансы уточняйте у владельца.</p>
+              </div>
+            </div>
+            <div class="amenity">
+              <div class="icon" aria-hidden="true">🕒</div>
+              <div>
+                <h3 class="h4">Поздний заезд*</h3>
+                <p class="muted">Обращение также предоставляет номер указанный для подачи бронирования.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="section" id="gallery">
+        <div class="container">
+          <div class="section-head">
+            <h2>Галерея</h2>
+          </div>
+
+          <div class="gallery">
+            <figure class="shot"><img src="photo_13.jpeg" alt="Территория" class="shot-img" style="width:100%;height:100%;object-fit:cover;display:block;"><figcaption>Территория</figcaption></figure>
+            <figure class="shot"><img src="photo_05.jpeg" alt="Номер" class="shot-img" style="width:100%;height:100%;object-fit:cover;display:block;"><figcaption>Фасад</figcaption></figure>
+            <figure class="shot"><img src="photo_01.jpeg" alt="Завтрак" class="shot-img" style="width:100%;height:100%;object-fit:cover;display:block;"><figcaption>Столовая</figcaption></figure>
+            <figure class="shot"><img src="photo_04.jpeg" alt="Зона отдыха" class="shot-img" style="width:100%;height:100%;object-fit:cover;display:block;"><figcaption>Зона отдыха</figcaption></figure>
+            <figure class="shot"><img src="photo_12.jpeg" alt="Вид на море" class="shot-img" style="width:100%;height:100%;object-fit:cover;display:block;"><figcaption>Море</figcaption></figure>
+            <figure class="shot"><img src="photo_03.jpeg" alt="Балкон" class="shot-img" style="width:100%;height:100%;object-fit:cover;display:block;"><figcaption>Балкон</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="section-head">
+            <h2>Частые вопросы</h2>
+            <p class="muted">Коротко отвечаем на то, что тормозит бронирование.</p>
+          </div>
+
+          <div class="faq" data-faq>
+            <details class="faq-item" open>
+              <summary>Во сколько заезд и выезд?</summary>
+              <p>Заезд и выезд осуществляется при договоренности. При наличии свободных номеров возможен ранний/поздний заезд.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Нужна ли предоплата?</summary>
+              <p>Предоплата осуществляется за 1 ночь, а далее оплата за номер по факту проживания.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Можно ли с детьми?</summary>
+              <p>Да конечно. Есть принадлежности для детей.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Есть ли трансфер?</summary>
+              <p>Основной вариант с вокзала Сочи — автобус №77 или маршрутки №79, 158, 170 до Лазаревского, затем автобус №78. Поездка займет около 1.5–2 часов. Также удобно использовать электричку до платформы «Лазаревская», далее автобус.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-cta" id="contacts">
+        <div class="container cta-grid">
+          <div>
+            <h2>Контакты и расположение</h2>
+            <p class="muted">
+              Адрес, ориентиры, как пройти. Ниже — готовые кнопки для звонка и мессенджера.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-card">
+                <div class="muted tiny">Телефон</div>
+                <a class="link-strong" href="tel:+79189099300" data-phone>+7 (918) 909‑93‑00</a>
+              </div>
+              <div class="contact-card">
+                <div class="muted tiny">WhatsApp</div>
+                <a class="link-strong" href="https://wa.me/79189099300" target="_blank" style="display:inline-flex;align-items:center;gap:6px;">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.549 4.107 1.51 5.833L.057 23.986l6.305-1.648A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.006-1.371l-.359-.213-3.722.973.994-3.628-.234-.373A9.818 9.818 0 1112 21.818z"/></svg>
+                  Написать в WhatsApp
+                </a>
+              </div>
+              <div class="contact-card">
+                <div class="muted tiny">Telegram</div>
+                <a class="link-strong" href="https://t.me/nairakarbashyan" target="_blank" style="display:inline-flex;align-items:center;gap:6px;">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="#229ED9"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L8.32 13.617l-2.96-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.828.942z"/></svg>
+                  Написать в Telegram
+                </a>
+              </div>
+              <div class="contact-card">
+                <div class="muted tiny">Адрес</div>
+                <div class="link-strong" data-address>Каткова щель, пер. Магистральная, 4</div>
+              </div>
+            </div>
+
+            <div class="cta-actions">
+              <a class="btn btn-primary" href="#booking">Оставить заявку</a>
+              <a class="btn btn-ghost" href="https://yandex.ru/maps/?ll=39.412388,43.853529&z=17&pt=39.412388,43.853529,pm2rdm~Гостевой+дом+ViArt" target="_blank" data-maps>Яндекс Карты</a>
+              <a class="btn btn-ghost" href="https://www.google.com/maps?q=43.853529,39.412388" target="_blank">Google Maps</a>
+            </div>
+
+          </div>
+
+          <div class="map">
+            <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A5cab6e875a63e4d5a3b987bb8868ae4eeab5793d46723e82162e8d2f5a71e857&amp;source=constructor" width="100%" height="400" frameborder="0" style="border-radius:12px;display:block;"></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <div class="brand brand--small">
+            <span class="brand-mark" aria-hidden="true">V_A</span>
+            <span class="brand-text">
+              <span class="brand-title">ViArt</span>
+              <span class="brand-subtitle">гостевой дом</span>
+            </span>
+          </div>
+          <p class="muted tiny">© <span data-year></span> Все права защищены.</p>
+        </div>
+        <div class="footer-right">
+          <a class="muted tiny" href="privacy.html">Политика конфиденциальности</a>
+          <a class="muted tiny" href="#top">Наверх</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LodgingBusiness",
+        "name": "Гостевой дом «ViArt»",
+        "telephone": "+7-918-909-93-00",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Каткова щель",
+          "streetAddress": "ул. Магистральная, 4",
+          "addressCountry": "RU"
+        }
+      }
+    </script>
+
+    <script src="./script.js" defer></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        var form = document.querySelector('[data-booking-form]');
+        var toast = document.querySelector('[data-toast]');
+
+        if (!form) return;
+
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+
+          var checkin  = form.querySelector('[name="checkin"]').value;
+          var checkout = form.querySelector('[name="checkout"]').value;
+          var guests   = form.querySelector('[name="guests"]').value;
+          var room     = form.querySelector('[name="room"]').value;
+          var phone    = form.querySelector('[name="phone"]').value;
+          var comment  = form.querySelector('[name="comment"]').value;
+
+          var text = '🏠 Новая заявка — Гостевой дом ViArt\n'
+            + '📅 Заезд: ' + checkin + '\n'
+            + '📅 Выезд: ' + checkout + '\n'
+            + '👥 Гостей: ' + guests + '\n'
+            + '🛏 Номер: ' + room + '\n'
+            + '📞 Телефон: ' + phone + '\n'
+            + (comment ? '💬 Комментарий: ' + comment : '');
+
+          var waUrl = 'https://wa.me/79189099300?text=' + encodeURIComponent(text);
+          var tgUrl = 'https://t.me/nairakarbashyan?text=' + encodeURIComponent(text);
+
+          window.open(waUrl, '_blank');
+          window.open(tgUrl, '_blank');
+
+          if (toast) {
+            toast.textContent = '✅ Заявка отправлена в WhatsApp и Telegram!';
+            toast.hidden = false;
+            setTimeout(function () { toast.hidden = true; }, 4000);
+          }
+
+          form.reset();
+        });
+      });
+    </script>
+  </body>
+</html>
